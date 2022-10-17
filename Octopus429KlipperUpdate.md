@@ -1,6 +1,6 @@
 For updating klipper on Octopus 429 in easiest way, you should do simple steps:
 
-Connect Octopus and Raspberry Pi (I use RP4, you should change it with your board):
+1. Connect Octopus and Raspberry Pi (I use RP4, you should change it corresponding to your board):
 
 | Raspberry Pi 4 | Octopus Pro 429 |
 | ------ | ------ |
@@ -20,7 +20,7 @@ Connect Octopus and Raspberry Pi (I use RP4, you should change it with your boar
 
 </details>
 
-<details><summary>Create gpio.sh (copy and execute in bash)</summary>
+<details><summary>2. Create gpio.sh (copy and execute in bash)</summary>
 
 ```
 cat > ~/gpio.sh <<EOF
@@ -64,7 +64,7 @@ chmod +x ~/gpio.sh
 ```
 </details>
 
-<details><summary>Main update script</summary>
+<details><summary>3. Main update script</summary>
 
 ```
 sudo service klipper stop
